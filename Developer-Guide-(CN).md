@@ -256,7 +256,7 @@
     - `torch.max` -> `torch.max`, `torch.argmax`, `torch.maximum`
     - `torch.min` -> `torch.min`, `torch.argmin`, `torch.minimum`
 
-  - 由于不支持`non-contigous`特性的, 与dim、stride相关的`Op`存在计算/存储代价
+  - 由于不支持`non-contigous`特性, 与dim、stride相关的`Op`存在计算/存储代价
 
     - `view`, `reshape`, `squeeze`, `unsqueeze`
     - `perimute`
