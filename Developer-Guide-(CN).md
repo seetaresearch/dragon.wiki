@@ -72,7 +72,7 @@
 
 - 算子
 
-  - 我们的`Op`实现为 **抽象计算设备/数据类型 **的计算 *Dispatcher*
+  - 我们的`Op`实现为 **抽象计算设备/数据类型** 的计算 *Dispatcher*
 
   - 主要任务是处理静态/动态参数、形状推理,
 
@@ -82,7 +82,7 @@
 
 - C++代码规范
 
-  - Google C++规范模板 [https://google.github.io/styleguide/cppguide.html]
+  - [Google C++规范模板](https://google.github.io/styleguide/cppguide.html)
 
   - 每个C++代码文件, 必须经过仓库内规定的`.clang-format`格式化,
 
@@ -317,7 +317,7 @@
 - 编写`Op`的单元测试, 考虑同时将所有的虚拟框架一起测试
 - 编写核心功能的单元测试
 
-## 5. 应用
+## 5. 算法平台开发
 
 ### 5.1 图像分类
 
